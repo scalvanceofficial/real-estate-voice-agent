@@ -1,0 +1,8 @@
+fastapi>=0.116,<1
+uvicorn[standard]>=0.35,<1
+psycopg[binary]>=3.2,<4
+python-dotenv>=1.1,<2
+apscheduler>=3.11,<4
+livekit-api>=1.0,<2
+livekit-agents==1.6.10
+livekit-plugins-google==1.6.10
